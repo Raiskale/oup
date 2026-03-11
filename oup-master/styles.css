@@ -1,0 +1,574 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: #fffefe;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input::placeholder {
+    color: #000 !important;   
+    opacity: 1 !important;     
+    font-style: normal;        
+}
+
+
+
+.lomake {
+  width: 210mm;
+  height: 297mm;
+  background: white;
+  padding: 2mm 10mm;
+  position: relative;
+  box-sizing: border-box;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.237);
+}
+
+.viiva {
+    width: 100%;
+    height: 1px;
+    background: black;
+    margin: 5mm 0;
+    opacity: 0.1;
+}
+
+.paivays {
+    position: absolute;
+    top: 15mm;
+    right: 20mm;
+    font-size: 12px;
+    opacity: 0.7;
+    font-weight: 500;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1.5mm;
+}
+
+.logo h1 {
+    font-weight: 300;
+    opacity: 0.5;
+    transform: scaleY(1.2);
+    transform: scaleX(0.85)
+}
+
+.logo img {
+    max-width: 8%;
+}
+
+.otsikko {
+    font-size: 1.15rem;
+    padding-top: 6.7mm;
+}
+
+.paivays2 {
+    position: absolute;
+    top: 37.5mm;
+    right: 25mm;
+    font-size: 12px;
+    opacity: 0.7;
+    font-weight: 500;
+}
+
+.kohde {
+    font-size: 1.15rem;
+    padding-top: 5mm;
+}
+
+.kohde span {
+    padding-right: 5mm;
+}
+
+.ensimmainen {
+    padding-top: 2mm;
+    border: 1px solid black;
+    padding-left: 2mm;
+}
+
+.ensimmainen label {
+    font-size: 0.7rem;
+}
+
+.kentta {
+    display: inline-block;
+    width: 60mm;     
+    border-bottom: 1px solid #000;
+    margin: 0 2mm;      
+    height: 6mm;       
+}
+
+.rivi {
+    display: flex;
+    align-items: center;   
+                
+}
+
+.kentta input {
+    border: none;
+    outline: none;
+    width: 100%;
+    height: 100%;
+    font-size: 12px;
+    background: transparent;
+}
+
+.kentta input::placeholder {
+    color: #000;         
+    opacity: 1;           
+    font-style: normal;   
+    font-weight: 400;     
+    font-size: 0.7rem;   
+}
+
+.rivi .kentta:nth-of-type(1) {
+     
+    width: 90mm; 
+}
+
+.rivi .kentta:nth-of-type(2) {
+    margin-left: 15mm;  
+    width: 45mm; 
+}
+
+.rivi2 {
+    display: flex;
+    align-items: center;   
+    flex-wrap: wrap;             
+}
+
+.rivi2 .kentta:nth-of-type(1) {
+    margin-left: 7.5mm;
+    width: 35mm;
+}
+
+.rivi2 .kentta:nth-of-type(2) {
+    margin-left: 6.7mm;
+    width: 45mm;
+}
+
+.rivi2 .kentta:nth-of-type(3) {
+    margin-left: 6.7mm;
+    width: 45mm;
+}
+
+.rivi2 .kentta:nth-of-type(4) {
+    margin-left: 12mm;
+    width: 63mm;
+}
+
+
+
+.alaviivateksti {
+    display: inline-block;
+    border-bottom: 1px solid #000;
+    margin-bottom: 1mm;
+    min-width: 98%;
+    font-size: 0.7rem;
+    line-height: 1.2;
+}
+
+.toinen {
+    padding-top: 1mm;
+    border: 1px solid black;
+    padding-left: 2mm;
+    padding-bottom: 0mm;
+    
+}
+
+
+.kohde2 {
+    font-size: 1.15rem;
+    padding-top: 12.5mm;
+}
+
+.kohde2 span {
+    padding-right: 5mm;
+}
+
+.kohde2.toka {
+    padding-top: 0;
+}
+
+.kohde2.sisainen {
+    padding-top: 0;
+    font-size: 0.7rem;
+}
+
+
+
+
+
+.muu-input {
+    border: none;                
+    border-bottom: 1px solid #000; 
+    background: transparent;       
+    font-size: 0.7rem;            
+    width: 50mm;                   
+    margin-left: 2mm;             
+    outline: none;              
+    height: 6mm;                  
+}
+
+.muu-input2 {
+    border: none;                
+    border-bottom: 1px solid #000; 
+    background: transparent;       
+    font-size: 0.7rem;            
+    width: 80mm;                          
+    outline: none;              
+    height: 6mm;                  
+}
+
+
+.checkbox-container {
+    display: flex;
+    flex-wrap: wrap; 
+        
+}
+
+.checkbox-item {
+    flex: 0 0 50%;   
+    display: flex;
+    align-items: center;
+    margin-bottom: 2mm;
+}
+
+.checkbox-item label {
+    font-size: 0.7rem;
+    margin-left: 5px; 
+}
+
+
+.koko-rivi {
+    flex: 0 0 100%;
+}
+
+
+.koko-rivi:last-child .muu-input {
+    width: 60mm;
+    
+}
+
+
+
+
+.isompi-laatikko {
+    display: flex;
+    gap: 0; 
+    width: 100%;
+}
+
+
+.isompi-laatikko .toinen {
+    min-width: 0; 
+
+}
+
+
+
+.isompi-laatikko .toinen:first-child {
+
+    flex: 0 0 45% !important;
+}
+
+.isompi-laatikko .toinen:last-child {
+    flex: 1; 
+}
+
+.pitka-viiva {
+    width: 60mm !important; 
+}
+
+
+.toinen .kohde2.sisainen {
+    margin-bottom: 2mm;
+}
+
+
+
+.input-container {
+    
+    width: 100%;
+}
+
+.input-rivi {
+    display: flex;
+    align-items: baseline; 
+    width: 100%;
+    margin-bottom: 0;    
+    padding-right: 4mm;    
+    
+}
+
+.input-rivi label {
+    font-size: 0.7rem;
+    white-space: nowrap;   
+    flex-shrink: 0;        
+    margin-right: 5mm;    
+    width: 45mm; 
+}
+
+.input-container .input-rivi:first-child .joustava-viiva {
+    width: 30mm;
+    align-self: last baseline;
+    flex-grow: 0;
+    margin-left: auto;
+}
+
+
+
+.joustava-viiva {
+    flex-grow: 1;          
+    border: none;
+    border-bottom: 1px solid #000;
+    background: transparent;
+    outline: none;
+    height: 5mm;
+    font-size: 0.7rem;
+    width: 100%;           
+}
+
+
+.yksikko {
+    font-size: 0.7rem;
+    margin-left: 1.5mm;
+}
+
+.vastausryhma {
+    display: flex;
+    margin-left: auto;
+    gap: 8mm;
+}
+
+
+.isompi-laatikko {
+    display: flex;
+    width: 100%;
+    align-items: stretch; 
+}
+
+.vasen-sarake {
+    flex: 0 0 45%; 
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.vasen-sarake .toinen {
+    border-right: none; 
+    width: 100%;
+    
+}
+
+.isompi-laatikko > .toinen:last-child {
+    flex: 1; 
+}
+
+
+.ensimmainen {
+    width: 100%;
+    border: 1px solid black;
+    padding: 5mm 2mm;
+    margin-bottom: 5mm;
+}
+
+
+
+
+.lyhyt-rivi label {
+    font-size: 0.7rem;
+    width: auto !important;    
+          
+   
+}
+
+.viiva-lyhyt {
+    width: 25mm;               
+    border: none;
+    border-bottom: 1px solid #000;
+    height: 5mm;
+    outline: none;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #000;
+    flex-grow: 0;
+}
+
+.viiva-lyhyt::placeholder {
+    color: #000;         
+    opacity: 1;           
+    font-style: normal;   
+    font-weight: 400;     
+    font-size: 0.7rem;   
+}
+
+.input-rivi-textarea {
+    width: 100%;
+    padding-right: 4mm; 
+    
+}
+
+.input-rivi-textarea h1.kohde2.sisainen {
+    margin-bottom: 0 !important;
+}
+
+.tekstialue {
+    width: 100%;           
+    min-height: 5mm;       
+    border: none;
+    border-bottom: 1px solid #000; 
+    background: transparent;
+    outline: none;         
+    
+   
+    resize: vertical;     
+    box-sizing: border-box; 
+    overflow: auto;        
+
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    line-height: 1.2;
+    display: block;        
+}
+
+
+
+
+
+.omistus-kokonaisuus {
+    display: flex;
+    align-items: stretch; 
+    border-top: 1px solid black;
+    margin-top: 2mm;
+}
+
+.omistus-kokonaisuus .vasen-sarake, 
+.omistus-kokonaisuus .oikea-sarake {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.venyva {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.venyva .input-rivi {
+    display: flex;
+    width: 100%;
+    margin-top: 1mm;
+}
+
+.venyva .input-rivi label {
+    width: auto;
+    
+}
+
+.venyva .input-rivi .joustava-viiva {
+    flex-grow: 1;
+    
+}
+
+
+.omistus-kokonaisuus .vasen-sarake .toinen {
+    border-right: 1px solid black;
+    border-top: none;
+}
+
+.omistus-kokonaisuus .oikea-sarake .toinen {
+    border-left: none;
+    border-top: none;
+}
+
+.omistus-kokonaisuus .oikea-sarake .toinen:last-child {
+    border-top: 1px solid black; 
+}
+
+
+.rekisteri-rivi {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.7rem;
+}
+
+.vastaus-pieni {
+    display: flex;
+    gap: 5px;
+    white-space: nowrap;
+    align-items: center;
+}
+
+.musta-viiva {
+    border-bottom: 1px solid black;
+    margin: 1mm 0;
+}
+
+.lihava {
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.oikea {
+    margin-left: auto;
+    font-size: 0.7rem;
+}
+
+.pieni-ohje {
+    font-size: 0.65rem;
+    margin-top: 2mm;
+}
+
+.teksti-valinta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    margin-bottom: 1mm;
+    gap: 10px;
+}
+
+.vuokra-rivi {
+    border-top: 1px solid black;
+    margin-top: auto; 
+    padding-top: 1mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+}
+
+.pieni-ohje {
+    font-size: 0.7rem;
+}
+
+.arvo {
+    font-size: 0.7rem;
+    
+}
+
+
+
+.tyhja-tila {
+    min-height: 10mm;
+    border: none;
+    margin-left: -2mm;
+    width: calc(100% + 2mm);
+    box-sizing: border-box;
+
+}
+
+

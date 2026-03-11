@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lomake | OP Pankki </title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="OP_Financial_Group (1).svg" type="image/x-icon">
+  </head>
+  <body>
+    <div class="lomake">
+      <div class="viiva"></div>
+      <div class="paivays">helmikuu 2020 1(8)</div>
+      <header class="logo">
+        <img src="OP_Financial_Group (1).svg" alt="">
+        <h1>OP Koti</h1>
+      </header>
+      <h1 class="otsikko">ISÄNNÖITSIJÄNTODISTUS</h1>
+      <div class="paivays2">Päivämäärä 27.02.2020</div>
+      <h1 class="kohde">
+        <span>1</span>TODISTUKSEN KOHDE
+      </h1>
+      <div class="ensimmainen">
+        <div class="rivi">
+          <label>Yhtiön nimi</label>
+          <span class="kentta">
+            <input type="text" placeholder="Asunto Oy Oulaisten Mäntypuisto">
+          </span>
+          <label>Y-tunnus</label>
+          <span class="kentta">
+            <input type="text" placeholder="2217256-7">
+          </span>
+        </div>
+        <div class="rivi2">
+          <label>Yhtiön rekisteröimispäivä</label>
+          <span class="kentta">
+            <input type="text" placeholder="16.10.2008">
+          </span>
+          <label>Voimassa olevan yhtiöjärjestyksen pvm</label>
+          <span class="kentta">
+            <input type="text" placeholder="13.01.2009">
+          </span>
+          <label>Huoneisto</label>
+          <span class="kentta">
+            <input type="text" placeholder="C 18">
+          </span>
+          <label>Kiinteistön sijaintipaikan osoite</label>
+          <span class="kentta">
+            <input type="text" placeholder="Ravikatu 10, 86300 OULAINEN">
+          </span>
+          <label>Osakkeiden numerot</label>
+          <span class="kentta">
+            <input type="text" placeholder="9226-10000">
+          </span>
+          <label>Osakkeiden lukumäärä</label>
+          <span style="width: 58mm;" class="kentta">
+            <input type="text" placeholder="775">
+          </span>
+          <span class="alaviivateksti">Yhtiö on siirtynyt sähköiseen Osakehuonerekisteriin: Ei</span>
+        </div>
+      </div>
+
+
+
+      <h1 class="kohde2">
+        <span>2</span>HUONEISTON TIEDOT
+      </h1>
+      <h1 class="kohde2 toka">
+
+
+        <span>2.1</span>Perustiedot
+      </h1>
+      <div class="isompi-laatikko">
+        <div class="vasen-sarake">
+          <div class="toinen">
+            <h1 class="kohde2 sisainen">
+              <span>2.1.1</span> Huoneiston yhtiöjärjestyksen mukainen käyttötarkoitus
+            </h1>
+            <div class="checkbox-container">
+              <div class="checkbox-item">
+                <input type="checkbox" id="asuinhuoneisto">
+                <label for="asuinhuoneisto">Asuinhuoneisto</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="liikehuoneisto">
+                <label for="liikehuoneisto">Liikehuoneisto</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="varasto">
+                <label for="varasto">Varasto</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="toimisto">
+                <label for="toimisto">Toimistohuoneisto</label>
+              </div>
+              <div class="checkbox-item koko-rivi">
+                <input type="checkbox" id="muu1">
+                <label for="muu1">Muu, mikä <input type="text" class="muu-input">
+                </label>
+              </div>
+              <div class="checkbox-item koko-rivi">
+                <label>Mahdollisesti poikkeava voimassaolevan rakennusluvan mukainen käyttötarkoitus <input type="text" class="muu-input2">
+                </label>
+              </div>
+            </div>
+          </div>
+          <div class="toinen">
+            <h1 class="kohde2 sisainen">
+              <span>2.1.2</span>Huoneiston sijainti
+            </h1>
+            <div class="input-container">
+              <div class="lyhyt-rivi">
+                <label>Tunnus</label>
+                <input type="text" placeholder="C 18" class="viiva-lyhyt">
+                <label>Kerros</label>
+                <input type="text" placeholder="" class="viiva-lyhyt">
+                <br>
+                <label>Muu sijaintitieto</label>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="oikea-sarake">
+          <div class="toinen">
+            <h1 class="kohde2 sisainen">
+              <span>2.1.3</span> Huoneiston pinta-ala
+            </h1>
+            <div class="input-container">
+              <div class="input-rivi">
+                <label for="pinta-ala">Yhtiöjärjestyksen mukainen pinta-ala</label>
+                <input type="text" id="pinta-ala" style="text-align: end;" placeholder="77,50" class="joustava-viiva">
+                <span class="yksikko">m²</span>
+              </div>
+              <div class="input-rivi">
+                <label>Huoneisto on tarkistusmitattu (SFS 5139I)</label>
+                <div class="vastausryhma">
+                  <div class="valinta">
+                    <input type="checkbox" id="mitattu-kylla">
+                    <label for="mitattu-kylla">Kyllä</label>
+                  </div>
+                  <div class="valinta">
+                    <input type="checkbox" id="mitattu-ei">
+                    <label for="mitattu-ei">Ei</label>
+                  </div>
+                </div>
+              </div>
+              <div class="input-rivi">
+                <label for="p-tarkistus">Tarkistusmitattu pinta-ala</label>
+                <input type="text" id="p-tarkistus" class="joustava-viiva">
+                <span class="yksikko">m²</span>
+              </div>
+              <div class="input-rivi">
+                <label for="p-jyvitetty">Jyvitetty pinta-ala</label>
+                <input type="text" id="p-jyvitetty" class="joustava-viiva">
+                <span class="yksikko">m²</span>
+              </div>
+            </div>
+          </div>
+          <div class="toinen">
+            <h1 class="kohde2 sisainen">2.1.4 Yhtiöjärjestyksen mukainen huoneiden lukumäärä</h1>
+            <div class="input-container">
+              <div class="input-rivi">
+                <label style="margin-right: -10mm;">Huoneistotyyppi</label>
+                <input type="text" placeholder="3 h + k" style="width: 60mm;" class="joustava-viiva">
+              </div>
+            </div>
+            <div class="input-rivi-textarea">
+              <h1 class="kohde2 sisainen">2.1.5 Muut osakkaan hallintaan kuuluvat tilat, pinta-ala ja sijainti</h1>
+              <textarea class="tekstialue"></textarea>
+            </div>
+          </div>
+          <div class="toinen">
+            <h1 class="kohde2 sisainen">2.1.6 Osakkaan ilmoittama huoneluku</h1>
+            <div class="input-container">
+              <div class="input-rivi">
+                <input type="text" style="width: 100%;" class="joustava-viiva">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <h1 class="kohde2">
+        <span>2.2</span> Omistusta, hallintaa ja luovuttamista koskevat tiedot
+      </h1>
+
+<div class="isompi-laatikko2 omistus-kokonaisuus">
+  <div class="vasen-sarake">
+    <div class="toinen venyva">
+      <h1 class="kohde2 sisainen"><span>2.2.1</span> Omistustiedot</h1>
+      
+      <div class="rekisteri-rivi">
+        <span>Osakkeet siirretty sähköiseen osakehuoneistorekisteriin</span>
+        <div style="margin-right: 2mm;" class="vastaus-pieni">
+          <input type="checkbox"> kyllä 
+          <input type="checkbox" checked> ei
+        </div>
+      </div>
+
+      <p class="pieni-ohje">Osakeluetteloon merkityt omistajat, päivämäärä, omistusosuus ja lisätiedot</p>
+      <div class="musta-viiva"></div>
+
+      <div class="input-rivi">
+        <h1 class="kohde2 sisainen">Oulaisten  Amiraali Oy</h1>
+        <span class="lihava oikea">100,00%</span>
+      </div>
+      <div class="input-rivi">
+        <label>Merkintäpvm</label>
+        <span class="arvo">16.10.2008</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="oikea-sarake">
+    <div class="toinen">
+      <h1 class="kohde2 sisainen"><span>2.2.2</span> Osakkeisiin tai huoneiston hallintaan kohdistuva käyttö- tai luovutusrajoitus</h1>
+      <div style="min-height: 10mm;"></div>
+    </div>
+
+    <div class="toinen venyva">
+      <h1 class="kohde2 sisainen"><span>2.2.3</span> Huoneiston ottaminen yhtiön hallintaan</h1>
+      <div class="teksti-valinta">
+        <span>Hallitus on päättänyt yhtiökokouksen kutsumisesta koolle huoneiston ottamiseksi yhtiön hallintaan</span>
+        <div class="vastaus-pieni"><input type="checkbox" checked> ei <input type="checkbox"> kyllä</div>
+      </div>
+      <div class="teksti-valinta">
+        <span>Huoneisto on päätetty yhtiökokouksessa ottaa yhtiön hallintaan</span>
+        <div class="vastaus-pieni"><input type="checkbox" checked> ei <input type="checkbox"> kyllä</div>
+      </div>
+      
+      <div class="input-rivi"><label>- päivämäärä</label><input type="text" class="joustava-viiva"></div>
+      <div class="input-rivi"><label>- hallinnan kestoaika</label><input type="text" class="joustava-viiva"></div>
+      
+      <label class="pieni-ohje">Haltuunottoon liittyvät lisätiedot</label>
+      <textarea class="tekstialue"></textarea>
+
+      <div class="vuokra-rivi">
+        <span style="margin-bottom: 5mm;">Yhtiö antanut huoneiston vuokralle</span>
+        <div class="vastaus-pieni"><input type="checkbox" checked> ei <input type="checkbox"> kyllä</div>
+      </div>
+
+      <div class="toinen tyhja-tila">
+        
+    </div>
+    </div>
+  </div>
+</div>
+
+
+
+      </div>
+    </div>
+  </body>
+</html>
